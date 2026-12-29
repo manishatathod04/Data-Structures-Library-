@@ -1,0 +1,56 @@
+#include <stdio.h>
+#include<stdlib.h>
+
+#pragma pack(1)
+ typedef  struct node 
+{
+    int data ;
+    struct  node *next;
+} NODE, *PNODE ,**PPNODE;
+
+void InsertFirst( PPNODE first ,int iNo) //  first ->address of first   , first and iNo is varible// two time pointer so PPNode, no deto
+{
+  // logic
+}
+
+void InsertLast( PPNODE first ,int iNo) 
+{
+  // logic
+}
+
+void Display(PNODE first) // PNODE because not modifie but modife the funtion then & of sometimes
+{
+ //logic
+}
+
+int Count(PNODE first)
+{
+  // logic
+  return 0;
+}
+int main()
+{
+   PNODE head= NULL;// pointer
+   int iRet =0; 
+   
+
+  InsertFirst(&head,51);  // address modifie the term
+  InsertFirst(&head,21);  // sequence is proper because srv first insert mhante
+  InsertFirst(&head,11);
+
+  Display(head); 
+
+   iRet =Count(head);
+   printf("Enter of node are : %d\n",iRet); //3
+
+  InsertLast(&head,101);
+  InsertLast(&head,111);
+  InsertLast(&head,121);
+
+  Display(head);
+
+  iRet =Count(head);
+  printf("Enter of node are : %d\n",iRet); //6
+
+   return EXIT_SUCCESS;
+}

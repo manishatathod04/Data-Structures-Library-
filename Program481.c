@@ -1,0 +1,35 @@
+#include <stdio.h>
+#include<stdlib.h>
+
+#pragma pack(1)
+struct node   // global 
+{
+    int data ; //4
+    struct  node *next; //8
+    
+};
+
+typedef struct node NODE;
+typedef struct node  * PNODE;
+typedef struct node ** PPNODE;
+
+
+
+int main()
+{
+   struct node obj;
+   struct node *p=NULL;
+   struct node **q =NULL;
+
+   obj.data =11;
+   obj.next=NULL;
+
+   p= &obj;
+   q= &p;
+   
+
+
+   
+
+    EXIT_SUCCESS;
+}
